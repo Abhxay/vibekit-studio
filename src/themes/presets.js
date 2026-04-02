@@ -1,5 +1,4 @@
-// VibeKit Studio — Theme Presets
-// Each theme defines the CSS variable values + metadata
+
 
 export const THEMES = {
   minimal: {
@@ -16,8 +15,8 @@ export const THEMES = {
     googleFonts: 'Playfair+Display:wght@400;700&family=Source+Sans+3:wght@300;400;600',
   },
 
-  neobrutал: {
-    id: 'neobrutал',
+  neobrutal: {
+    id: 'neobrutal',
     name: 'Neo-Brutal',
     emoji: '⚡',
     description: 'Yellow chaos, hard borders, zero compromise',
