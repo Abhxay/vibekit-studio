@@ -4,8 +4,8 @@
 
 A full-stack web app where users pick a design "vibe", build a themed mini-site using a live page builder, and publish it to a public URL.
 
-**Live URL:** `https://vibekit-studio.netlify.app` *(replace after deploy)*
-**GitHub:** `https://github.com/Abhxay/vibekit-studio` *(replace after push)*
+**Live URL:** `https://vibekitstudio.netlify.app
+*
 
 ---
 
